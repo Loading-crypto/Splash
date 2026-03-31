@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+#httml {
+    background-color: black;
+    padding-left: 3rem;
+    padding-bottom: 3rem;
+    padding-right: 3rem;
+}
+
+#ibody {
+    background-color: white;
+}
+
+#headerb {
+    text-align: center;
+    font-size: 3rem;
+    color: white;
+    background-color: black;
+    padding-bottom: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+table th {
+    flex: 1 1 calc(50% - 0.5rem);
+    min-width: 250px;
+}
+
+menu {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+menu img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+}
+
+h2, h3 {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+h2 {
+    font-size: 14px;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+.stars {
+    display: flex;
+    gap: 5px;
+    margin: 0.5rem 0;
+}
+
+.star {
+    font-size: 20px;
+    color: gray;
+    cursor: pointer;
+    transition: color 0.3s;
+    padding: 0;
+    margin: 0;
+}
+
+.star:hover {
+    color: gold;
+}
+
+.ac, .bn {
+    display: block;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.ac button, .bn button {
+    width: 100%;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+/* Mobile devices (small phones) */
+@media (max-width: 480px) {
+    html {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    header {
+        font-size: 1.5rem;
+    }
+
+    table th {
+        flex: 1 1 100%;
+    }
+
+    menu {
+        padding: 0.75rem;
+    }
+
+    h2 {
+        font-size: 12px;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+
+    .star {
+        font-size: 16px;
+    }
+}
+
+/* Tablets and larger phones */
+@media (min-width: 481px) and (max-width: 768px) {
+    html {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        padding-bottom: 1.5rem;
+    }
+
+    header {
+        font-size: 2rem;
+    }
+
+    table th {
+        flex: 1 1 calc(50% - 0.5rem);
+    }
+
+    h2 {
+        font-size: 13px;
+    }
+}
+
+/* Large screens and desktops */
+@media (min-width: 1200px) {
+    table th {
+        flex: 1 1 calc(50% - 0.5rem);
+    }
+
+    h2 {
+        font-size: 14px;
+    }
+}
+
+
